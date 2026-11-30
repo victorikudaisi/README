@@ -14,33 +14,46 @@ What should we do next?**
 
 ## Selected Projects
 
+Projects exploring financial activity, customer behaviour and business performance through SQL, Excel and Power BI.
+
 ### Wealth & Investment Analytics
-An analysis of wallet activity, investment portfolios and transaction performance using PostgreSQL and Power BI.
+**PostgreSQL · Power BI · DAX**
 
-- Explored deposits, withdrawals, investment purchases and redemptions.
-- Built dashboards covering wallet balances, asset allocation and transaction trends.
-- Used SQL, data modelling and DAX to connect detailed records with portfolio-level reporting.
+Analysed wallet transactions and investment activity to understand portfolio composition, customer participation and financial trends.
 
-### AdventureWorks Sales Dashboard
-An interactive Power BI dashboard examining sales performance across multiple years and regions.
+- Examined deposits, withdrawals, investment purchases and redemptions.
+- Built interactive dashboards covering wallet balances, asset allocation and transaction performance.
+- Combined SQL analysis, data modelling and DAX measures to support exploration across reporting periods.
 
-- Analysed revenue, order trends and regional performance.
-- Created views that help users explore performance across North America, Europe and the Pacific.
-- Presented commercial metrics through clear, interactive reporting.
+**[Explore project:**
+
+
+### AdventureWorks Sales Performance Analysis
+**Power BI · Business Intelligence**
+
+Developed an interactive dashboard to examine sales performance across multiple years and geographic markets.
+
+- Analysed revenue, order trends and regional contributions.
+- Compared performance across North America, Europe and the Pacific.
+- Organised commercial metrics into views that support performance reviews and further investigation.
+
+**Explore project : https://github.com/victorikudaisi/AdventureWorks-Sales-Analysis-Dashboard**
+
+---
 
 ### Telecom Customer Churn Analysis
-A Power BI project exploring customer churn across a dataset of more than 7,000 customers.
+**Power BI · Customer Analytics**
 
-- Investigated customer characteristics and service patterns associated with churn.
-- Examined revenue exposure and customer segments requiring attention.
-- Presented findings to support retention discussions.
+Explored churn patterns across more than 7,000 telecom customers to identify customer segments and service characteristics associated with attrition.
 
-### Hospital Readmission Analysis
-An Excel dashboard exploring patient readmission patterns and their operational implications.
+- Investigated patterns linked to customer departures.
+- Examined revenue exposure and higher-risk customer segments.
+- Presented findings through interactive dashboards to inform retention priorities.
 
-- Examined readmission rates, higher-risk patient segments and departmental differences.
-- Used Power Query, PivotTables and slicers to support exploration.
-- Presented clinical and cost-related patterns in an accessible reporting format.
+**Explore project: https://github.com/victorikudaisi/Parallex-Telecom-Customer-Churn-Analysis**
+
+---
+
 
 ## Professional Focus
 In fintech, I analyse merchant activity, transaction values, payment outcomes and gateway performance. I prepare reports across currencies and reconcile results against source records before presenting findings.
