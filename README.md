@@ -25,7 +25,7 @@ Analysed wallet transactions and investment activity to understand portfolio com
 - Built interactive dashboards covering wallet balances, asset allocation and transaction performance.
 - Combined SQL analysis, data modelling and DAX measures to support exploration across reporting periods.
 
-**[Explore project:**
+**[Explore project: https://github.com/victorikudaisi/Wealth-Investment-Analytics**
 
 
 ### AdventureWorks Sales Performance Analysis
